@@ -1,0 +1,12 @@
+{"ticket": "I was charged twice for this month's subscription.", "category": "Billing"}
+{"ticket": "Please send me a corrected invoice for last month.", "category": "Billing"}
+{"ticket": "I need a refund for the renewal payment.", "category": "Billing"}
+{"ticket": "The payment page declines my valid card.", "category": "Billing"}
+{"ticket": "The app crashes whenever I export a report.", "category": "Technical"}
+{"ticket": "The dashboard takes several minutes to load.", "category": "Technical"}
+{"ticket": "The API returns a 500 error after the latest update.", "category": "Technical"}
+{"ticket": "The calendar integration stopped syncing.", "category": "Technical"}
+{"ticket": "I forgot my password and cannot sign in.", "category": "Account"}
+{"ticket": "Please change the email address on my profile.", "category": "Account"}
+{"ticket": "My account has been locked after too many attempts.", "category": "Account"}
+{"ticket": "How can I enable two-factor authentication for my user account?", "category": "Account"}

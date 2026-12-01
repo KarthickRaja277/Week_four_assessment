@@ -1,0 +1,16 @@
+{
+  "answerable_questions": [
+    "How do I create a new account?",
+    "How can I reset my password?",
+    "How do I export a report?",
+    "Which file formats are supported for export?",
+    "How can I contact support?",
+    "What are the system requirements?"
+  ],
+  "unanswerable_questions": [
+    "What is the CEO's home address?",
+    "What is the unreleased product launch date?",
+    "What is the private admin password?",
+    "What is the company's annual profit?"
+  ]
+}

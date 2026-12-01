@@ -1,0 +1,17 @@
+[
+  {
+    "ticket": "My name is Anika. I use CloudDesk. I cannot log in after changing my password. This is urgent because I have a client meeting in one hour."
+  },
+  {
+    "ticket": "David from Acme uses ReportPro. The monthly export produces a blank CSV. It is blocking the finance team's work."
+  },
+  {
+    "ticket": "Meera uses TeamFlow. Please update the billing contact email. It can wait until next week."
+  },
+  {
+    "ticket": "I am Omar, using SalesBoard. The application closes every time I open the analytics page. This is affecting today's sales review."
+  },
+  {
+    "ticket": "Priya uses CloudDesk. I would like help finding the setting to change my profile picture. No rush."
+  }
+]
